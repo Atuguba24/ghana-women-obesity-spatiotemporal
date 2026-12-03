@@ -35,3 +35,7 @@ Penalised-complexity priors are used throughout. The interaction structure is ch
 ## Software
 
 Analyses were run in R 4.5.1 with R-INLA 25.10.19, sf, spdep, survey, terra, exactextractr, dplyr, ggplot2, patchwork and ggrepel. Run the scripts from the project folder (the folder that contains run_all.R).
+
+## Topic 2 (Chapter 5): robustness of the hotspots
+
+Scripts `R/10_t2_prepare.R` to `R/16_t2_synthesis_figures.R`, with settings in `R/config_topic2.R` and helpers in `R/topic2_functions.R`, test how robust the district hotspots are to the spatial weights, multiple-testing control, DHS GPS displacement and the areal unit. Run them after the Topic 1 pipeline with `source("run_topic2.R")`. See [README_topic2.md](README_topic2.md) for the run order, run time and outputs.
