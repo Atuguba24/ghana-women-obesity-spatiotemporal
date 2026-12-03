@@ -15,7 +15,7 @@ source("R/functions.R")
 # ---- 1. Packages -----------------------------------------------------------------
 cran_pkgs <- c("sf", "spdep", "haven", "dplyr", "tidyr", "purrr", "stringr",
                "readr", "survey", "Matrix", "ggplot2", "patchwork", "scales",
-               "jsonlite", "terra", "exactextractr")
+               "jsonlite", "terra", "exactextractr", "ggrepel")
 missing <- cran_pkgs[!vapply(cran_pkgs, requireNamespace, logical(1), quietly = TRUE)]
 if (length(missing)) install.packages(missing)
 
